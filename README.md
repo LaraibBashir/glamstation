@@ -89,11 +89,9 @@ Requires Python 3. The app was developed and demonstrated on Windows.
 - **Round Robin is not implemented**, although an earlier description of this repository mentioned it.
 - There are no automated tests.
 
-## What I learned
+## Technical review
 
-<!-- CONFIRM: drafted from the code, not from your own words. Rewrite in your voice before publishing. -->
-
-Priority scheduling looks better until you follow the lowest-priority customer. Working through the numbers also showed how a small modelling choice, such as the waiting allowance, can make two algorithms impossible to compare fairly.
+Priority scheduling serves urgent bookings sooner at the expense of the lowest-priority customer. The results also show how a small modelling choice, such as the waiting allowance, can make two algorithms impossible to compare fairly.
 
 ## Team
 
